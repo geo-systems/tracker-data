@@ -1,74 +1,56 @@
 [
   {
     "bullOrbearForCryptoInvestor": "bearish",
-    "details": "The Pots Money platform experienced an exploit where a governance-enabled account minted 1 billion IBS tokens, subsequently draining approximately $5.71 million in USDT from the liquidity pool on BNB Chain. Following the attack, the IBS token price plummeted by 100%, and the stolen funds remain in an identified wallet, with no recovery plan publicly disclosed.",
-    "sourceName": "Cointelegraph",
-    "sourceUrl": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-5-71m-usdt-bnb-chain",
-    "title": "Pots Money Suffers $5.71M Exploit on BNB Chain",
-    "id": "66e93945-c97d-4d53-867c-6fbbd0bd737e",
-    "ts": 1795999763694
+    "details": "Bitcoin closed November under $60,000, marking its most significant monthly decline since June 2022, down approximately 23% from its opening price. The cryptocurrency also recorded its eighth consecutive weekly loss. Ethereum, XRP, and Solana similarly experienced substantial price reductions, contributing to a generally bearish market sentiment.",
+    "sourceName": "Morningstar",
+    "sourceUrl": "https://www.morningstar.com/news/dow-jones/2026-11-30-bitcoin-below-60000-as-gains-subside-update",
+    "title": "Bitcoin Ends November as Worst Month Since 2022, Below $60K",
+    "id": "12face14-ed2e-42aa-859c-ba6bac69617c",
+    "ts": 1796083003675
+  },
+  {
+    "bullOrbearForCryptoInvestor": "neutral",
+    "details": "Ethereum developers are advancing plans to integrate post-quantum cryptography, introducing new consensus rules and economic incentives to bolster network security against potential future threats from artificial intelligence and quantum computing. This strategic move highlights a shift in development priorities towards long-term network resilience.",
+    "sourceName": "Forbes",
+    "sourceUrl": "https://www.forbes.com/sites/anastasiachernikova/2026/11/30/ai-is-forcing-ethereum-to-rethink-its-security-roadmap/",
+    "title": "Ethereum Accelerates Post-Quantum Security Upgrade Plans",
+    "id": "c60d1a46-d909-4ab5-adfc-e1afa69fb942",
+    "ts": 1796083003675
+  },
+  {
+    "bullOrbearForCryptoInvestor": "bullish",
+    "details": "Despite facing billions in unrealized paper losses from their existing digital asset holdings, Bitmine Immersion Technologies and Michael Saylor's Strategy have continued to acquire more Ether and Bitcoin, respectively. Bitmine's Ether reserves are nearing 5% of the total circulating supply, while Strategy added 1,195 BTC for $71.5 million.",
+    "sourceName": "The Block",
+    "sourceUrl": "https://www.theblockcrypto.com/post/279878/michael-saylors-strategy-adds-another-71-5-million-worth-of-bitcoin-as-paper-losses-remain-in-the-billions",
+    "title": "Major Firms Bitmine, Strategy Buy More Crypto Despite Billions in Paper Losses",
+    "id": "61e0a172-02dd-41d6-b319-f6dcd86dc7cb",
+    "ts": 1796083003675
+  },
+  {
+    "bullOrbearForCryptoInvestor": "bullish",
+    "details": "Binance, the world's largest cryptocurrency exchange, announced plans to enable trading in over 1,000 Hong Kong-listed equities and exchange-traded funds (ETFs), allowing users to purchase them directly using the USDC stablecoin. This initiative marks a significant expansion into traditional finance, aiming to evolve into a comprehensive \"all finance\" platform.",
+    "sourceName": "Moneyweb",
+    "sourceUrl": "https://www.moneyweb.co.za/moneyweb-crypto/binance-widens-stock-trading-in-push-into-traditional-finance/",
+    "title": "Binance to Offer Hong Kong Stock & ETF Trading, Expanding to TradFi",
+    "id": "50a448b5-794b-4f4b-bff5-3470bd45b734",
+    "ts": 1796083003675
   },
   {
     "bullOrbearForCryptoInvestor": "bearish",
-    "details": "Proposed legislation in Massachusetts that aims to prohibit cryptocurrency ATM machines faces a crucial deadline of January 5, 2027. If not passed and signed into law by then, the bill will require reintroduction. This initiative seeks to combat fraud, following FBI reports of nearly $389 million in losses from crypto ATM scams nationwide in 2025.",
-    "sourceName": "Cointelegraph",
-    "sourceUrl": "https://cointelegraph.com/news/crypto-atm-kiosks-january-deadline-massachusetts-report",
-    "title": "Massachusetts Considers January Deadline for Crypto ATM Ban",
-    "id": "0401d5af-6493-4044-a705-b0a6a953923c",
-    "ts": 1795999763694
+    "details": "Changpeng Zhao, founder of Binance, warned that the cryptocurrency industry should brace for continued hacks at the current pace for another six to twelve months. He estimated that $8.8 billion has been stolen in 2026, and urged crypto firms to heavily invest in security measures and collaborate on an industry-wide alliance to counter evolving threats, particularly those driven by AI.",
+    "sourceName": "TradingView",
+    "sourceUrl": "https://www.tradingview.com/news/coindesk:ef571d798031d:0-binance-founder-warns-of-daily-crypto-hacks-as-ai-threats-grow/",
+    "title": "CZ Predicts Crypto Hacks Will Persist for 6-12 More Months",
+    "id": "f065e0fb-ea90-48f0-b301-07588bf189ae",
+    "ts": 1796083003675
   },
   {
-    "bullOrbearForCryptoInvestor": "neutral",
-    "details": "Ethereum developers have scheduled the Glamsterdam hardfork to activate on the Hoodi testnet on December 15, 2026. This decision moves forward despite ongoing concerns regarding potential smart contract compatibility issues related to the planned changes in the gas repricing mechanism.",
-    "sourceName": "FXStreet",
-    "sourceUrl": "https://www.fxstreet.com/cryptocurrencies/news/ethereum-sets-december-15-glamsterdam-testnet-launch-despite-gas-concerns-202611281855",
-    "title": "Ethereum's Glamsterdam Testnet Launch Set for December 15",
-    "id": "ccaf448d-bbe2-422a-895b-8a149cbc8789",
-    "ts": 1795999763694
-  },
-  {
-    "bullOrbearForCryptoInvestor": "bullish",
-    "details": "BNB Chain, in collaboration with South Korea's Woori Bank and Better Payment Network (BPN), is reportedly planning a pilot program for cross-border stablecoin payments. The initiative aims to establish payment corridors between South Korea and both Brazil and Hong Kong, signaling a significant step towards integrating digital assets into traditional financial systems.",
-    "sourceName": "Crypto.news",
-    "sourceUrl": "https://crypto.news/bnb-chain-partners-with-south-koreas-woori-bank-to-explore-cross-border-stablecoin-payments/",
-    "title": "BNB Chain Partners with Woori Bank for Cross-Border Stablecoin Payments",
-    "id": "c36c46c0-cc09-40d9-a144-cd1014584429",
-    "ts": 1795999763694
-  },
-  {
-    "bullOrbearForCryptoInvestor": "neutral",
-    "details": "VeChain has acknowledged a \"Something went wrong\" error impacting the Apps tab in its VeWorld wallet for some iOS and Android users. The development team has confirmed that all user funds remain secure and advises against resetting or reinstalling the application, as a fix is currently being developed and will be released soon.",
-    "sourceName": "Crypto.news",
-    "sourceUrl": "https://crypto.news/vechain-confirms-veworld-wallet-error-assures-users-funds-are-safe-and-warns-against-reinstalling-app/",
-    "title": "VeChain Confirms VeWorld Wallet Error, Assures User Funds are Safe",
-    "id": "af025e3c-9526-4c77-8081-50ba384885d9",
-    "ts": 1795999763694
-  },
-  {
-    "bullOrbearForCryptoInvestor": "bullish",
-    "details": "Binance has announced a new offering that will allow global users to trade over 1,000 Hong Kong stocks and ETFs using USDC, starting December 1. This expansion bridges traditional financial markets with the crypto ecosystem, enhancing the utility and accessibility of the stablecoin for a broader range of investment opportunities.",
-    "sourceName": "Binance Square",
-    "sourceUrl": "https://www.binance.com/en/square/9796791660608",
-    "title": "Binance Unlocks 1,000+ Hong Kong Stocks for Global USDC Trading",
-    "id": "02adc8c9-9134-455c-92c1-1aba70772edb",
-    "ts": 1795999763694
-  },
-  {
-    "bullOrbearForCryptoInvestor": "bullish",
-    "details": "Data indicates that Bitcoin addresses holding between 1,000 and 10,000 BTC have collectively added a net of 121,117 BTC in the fourth quarter. This accumulation defies historical year-end selling trends, occurring even as Bitcoin's price has fallen by nearly 30% over the same period, suggesting strong conviction among large holders for future price recovery.",
-    "sourceName": "Bitcoin.com",
-    "sourceUrl": "https://news.bitcoin.com/bitcoin-whales-add-121117-btc-as-price-falls-nearly-30/",
-    "title": "Bitcoin Whales Accumulate 121,117 BTC Amidst 30% Price Drop",
-    "id": "6cd7b332-9950-4188-a24a-a9b87f35b1de",
-    "ts": 1795999763694
-  },
-  {
-    "bullOrbearForCryptoInvestor": "neutral",
-    "details": "A House of Commons committee in the UK has retained a clause in the Financial Services and Markets Bill that could enable ministers to extend stablecoin recovery rules to issuers. This provision may allow issuers to prevent the movement of suspected stolen tokens, even when held in self-hosted wallets, potentially increasing regulatory oversight and consumer protection.",
-    "sourceName": "CryptoSlate",
-    "sourceUrl": "https://cryptoslate.com/a-uk-bill-could-help-recover-stablecoins-from-self-hosted-wallets/",
-    "title": "UK Bill Could Aid Stablecoin Recovery from Self-Hosted Wallets",
-    "id": "1f27f8bc-cbfd-4d71-b8a5-af4d7cae3683",
-    "ts": 1795999763694
+    "bullOrbearForCryptoInvestor": "bearish",
+    "details": "The World Liberty Financial (WLFI) token, associated with Donald Trump's sons, experienced a dramatic overnight price crash of over 50%, with its value falling more than 90% since its launch in September 2025. The venture cited reducing leverage and selling some treasury crypto to address debt after Binance reportedly closed perpetual futures positions for WLFI.",
+    "sourceName": "Investing.com",
+    "sourceUrl": "https://www.investing.com/news/cryptocurrency-news/price-falls-below-59000-more-than-9-off-mondays-peak--bitcoin-btc-3701618",
+    "title": "Trump-Backed WLFI Crypto Token Suffers Over 50% Price Drop",
+    "id": "564755cc-468a-4915-8ae1-21e1d6036844",
+    "ts": 1796083003675
   }
 ]
