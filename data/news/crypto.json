@@ -1,56 +1,74 @@
 [
   {
     "bullOrbearForCryptoInvestor": "bearish",
-    "details": "The WLFI token, associated with the Trump family-backed World Liberty Financial DeFi venture, has experienced a severe sell-off, losing over 50% of its value in the past 24 hours to hit record lows. This rout coincided with a significant transfer of 12,121 ETH from a strategic reserve address linked to the project, reportedly to cover a $75 million stablecoin loan.",
-    "sourceName": "CoinDesk",
-    "sourceUrl": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-50-amid-binance-scrutiny/",
-    "title": "Trump-Linked WLFI Token Crashes Over 50%",
-    "id": "dcb78b05-b907-45a6-82a7-731ecf5fca2e",
-    "ts": 1795944564698
+    "details": "The Pots Money platform experienced an exploit where a governance-enabled account minted 1 billion IBS tokens, subsequently draining approximately $5.71 million in USDT from the liquidity pool on BNB Chain. Following the attack, the IBS token price plummeted by 100%, and the stolen funds remain in an identified wallet, with no recovery plan publicly disclosed.",
+    "sourceName": "Cointelegraph",
+    "sourceUrl": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-5-71m-usdt-bnb-chain",
+    "title": "Pots Money Suffers $5.71M Exploit on BNB Chain",
+    "id": "66e93945-c97d-4d53-867c-6fbbd0bd737e",
+    "ts": 1795999763694
+  },
+  {
+    "bullOrbearForCryptoInvestor": "bearish",
+    "details": "Proposed legislation in Massachusetts that aims to prohibit cryptocurrency ATM machines faces a crucial deadline of January 5, 2027. If not passed and signed into law by then, the bill will require reintroduction. This initiative seeks to combat fraud, following FBI reports of nearly $389 million in losses from crypto ATM scams nationwide in 2025.",
+    "sourceName": "Cointelegraph",
+    "sourceUrl": "https://cointelegraph.com/news/crypto-atm-kiosks-january-deadline-massachusetts-report",
+    "title": "Massachusetts Considers January Deadline for Crypto ATM Ban",
+    "id": "0401d5af-6493-4044-a705-b0a6a953923c",
+    "ts": 1795999763694
   },
   {
     "bullOrbearForCryptoInvestor": "neutral",
-    "details": "Binance has transferred 7,500 Bitcoin, valued at approximately $500 million, out of its Secure Asset Fund for Users (SAFU) and swapped it for USDC. This move is intended to replenish the stablecoin reserves within the emergency fund.",
+    "details": "Ethereum developers have scheduled the Glamsterdam hardfork to activate on the Hoodi testnet on December 15, 2026. This decision moves forward despite ongoing concerns regarding potential smart contract compatibility issues related to the planned changes in the gas repricing mechanism.",
+    "sourceName": "FXStreet",
+    "sourceUrl": "https://www.fxstreet.com/cryptocurrencies/news/ethereum-sets-december-15-glamsterdam-testnet-launch-despite-gas-concerns-202611281855",
+    "title": "Ethereum's Glamsterdam Testnet Launch Set for December 15",
+    "id": "ccaf448d-bbe2-422a-895b-8a149cbc8789",
+    "ts": 1795999763694
+  },
+  {
+    "bullOrbearForCryptoInvestor": "bullish",
+    "details": "BNB Chain, in collaboration with South Korea's Woori Bank and Better Payment Network (BPN), is reportedly planning a pilot program for cross-border stablecoin payments. The initiative aims to establish payment corridors between South Korea and both Brazil and Hong Kong, signaling a significant step towards integrating digital assets into traditional financial systems.",
+    "sourceName": "Crypto.news",
+    "sourceUrl": "https://crypto.news/bnb-chain-partners-with-south-koreas-woori-bank-to-explore-cross-border-stablecoin-payments/",
+    "title": "BNB Chain Partners with Woori Bank for Cross-Border Stablecoin Payments",
+    "id": "c36c46c0-cc09-40d9-a144-cd1014584429",
+    "ts": 1795999763694
+  },
+  {
+    "bullOrbearForCryptoInvestor": "neutral",
+    "details": "VeChain has acknowledged a \"Something went wrong\" error impacting the Apps tab in its VeWorld wallet for some iOS and Android users. The development team has confirmed that all user funds remain secure and advises against resetting or reinstalling the application, as a fix is currently being developed and will be released soon.",
+    "sourceName": "Crypto.news",
+    "sourceUrl": "https://crypto.news/vechain-confirms-veworld-wallet-error-assures-users-funds-are-safe-and-warns-against-reinstalling-app/",
+    "title": "VeChain Confirms VeWorld Wallet Error, Assures User Funds are Safe",
+    "id": "af025e3c-9526-4c77-8081-50ba384885d9",
+    "ts": 1795999763694
+  },
+  {
+    "bullOrbearForCryptoInvestor": "bullish",
+    "details": "Binance has announced a new offering that will allow global users to trade over 1,000 Hong Kong stocks and ETFs using USDC, starting December 1. This expansion bridges traditional financial markets with the crypto ecosystem, enhancing the utility and accessibility of the stablecoin for a broader range of investment opportunities.",
+    "sourceName": "Binance Square",
+    "sourceUrl": "https://www.binance.com/en/square/9796791660608",
+    "title": "Binance Unlocks 1,000+ Hong Kong Stocks for Global USDC Trading",
+    "id": "02adc8c9-9134-455c-92c1-1aba70772edb",
+    "ts": 1795999763694
+  },
+  {
+    "bullOrbearForCryptoInvestor": "bullish",
+    "details": "Data indicates that Bitcoin addresses holding between 1,000 and 10,000 BTC have collectively added a net of 121,117 BTC in the fourth quarter. This accumulation defies historical year-end selling trends, occurring even as Bitcoin's price has fallen by nearly 30% over the same period, suggesting strong conviction among large holders for future price recovery.",
     "sourceName": "Bitcoin.com",
-    "sourceUrl": "https://news.bitcoin.com/binance-moves-7500-bitcoin-out-of-emergency-fund-in-500m-usdc-swap/",
-    "title": "Binance Moves 7,500 BTC from SAFU to USDC",
-    "id": "0b61933e-6e3c-4e8f-b4d1-2a0794660eaa",
-    "ts": 1795944564698
+    "sourceUrl": "https://news.bitcoin.com/bitcoin-whales-add-121117-btc-as-price-falls-nearly-30/",
+    "title": "Bitcoin Whales Accumulate 121,117 BTC Amidst 30% Price Drop",
+    "id": "6cd7b332-9950-4188-a24a-a9b87f35b1de",
+    "ts": 1795999763694
   },
   {
-    "bullOrbearForCryptoInvestor": "bearish",
-    "details": "Spain's anti-money laundering unit, Sepblac, has been granted new powers to freeze crypto-asset accounts, bank accounts, and payment accounts on its own initiative, without requiring a prior court order. This measure aims to combat money laundering and terrorist financing more swiftly.",
-    "sourceName": "CoinDesk",
-    "sourceUrl": "https://www.coindesk.com/policy/2026/11/26/spains-anti-money-laundering-unit-can-now-freeze-crypto-accounts-without-a-judges-order/",
-    "title": "Spain's AML Unit Can Freeze Crypto Without Court Order",
-    "id": "21670f00-714f-4fdb-9e7c-70ae704c99a0",
-    "ts": 1795944564698
-  },
-  {
-    "bullOrbearForCryptoInvestor": "bearish",
-    "details": "Hong Kong-based crypto market maker Auros is reportedly winding down its operations. This news comes as Andrei Grachev, managing partner at DWF Labs, predicts a challenging period for mid-sized market makers, suggesting many will fail due to thin margins in the current market.",
-    "sourceName": "CoinDesk",
-    "sourceUrl": "https://www.coindesk.com/business/2026/11/27/crypto-market-maker-auros-is-winding-down-operations-sources/",
-    "title": "Mid-Size Crypto Market Maker Auros Halts Operations",
-    "id": "918bcb04-5265-4d91-8c21-91556a2dfb09",
-    "ts": 1795944564698
-  },
-  {
-    "bullOrbearForCryptoInvestor": "bearish",
-    "details": "Pablo Hernandez de Cos, the incoming European Central Bank (ECB) chief, has expressed a preference for tokenized bank deposits over stablecoins and Bitcoin for the future monetary system. He emphasizes improving existing financial systems while enabling new technologies like tokenization, aligning with past stances on high capital requirements for bank's direct crypto holdings.",
-    "sourceName": "CoinDesk",
-    "sourceUrl": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin/",
-    "title": "ECB Chief Favors Tokenized Bank Deposits",
-    "id": "bbd08876-dce1-41f3-8dd0-a0d43bc72b14",
-    "ts": 1795944564698
-  },
-  {
-    "bullOrbearForCryptoInvestor": "bearish",
-    "details": "Bitcoin exchange-traded funds (ETFs) have experienced record outflows, totaling $5.78 billion. BlackRock's IBIT led this exodus with $4.83 billion in withdrawals, indicating a significant shift in institutional sentiment and contributing to Bitcoin's recent price struggles.",
-    "sourceName": "Bitcoin.com",
-    "sourceUrl": "https://news.bitcoin.com/blackrock-leads-record-5-78b-bitcoin-etf-exodus-with-4-83b-exit/",
-    "title": "Bitcoin ETFs See Record $5.78B Outflows",
-    "id": "0af89c28-8cb7-4e9e-8425-334b1cfaf1ed",
-    "ts": 1795944564698
+    "bullOrbearForCryptoInvestor": "neutral",
+    "details": "A House of Commons committee in the UK has retained a clause in the Financial Services and Markets Bill that could enable ministers to extend stablecoin recovery rules to issuers. This provision may allow issuers to prevent the movement of suspected stolen tokens, even when held in self-hosted wallets, potentially increasing regulatory oversight and consumer protection.",
+    "sourceName": "CryptoSlate",
+    "sourceUrl": "https://cryptoslate.com/a-uk-bill-could-help-recover-stablecoins-from-self-hosted-wallets/",
+    "title": "UK Bill Could Aid Stablecoin Recovery from Self-Hosted Wallets",
+    "id": "1f27f8bc-cbfd-4d71-b8a5-af4d7cae3683",
+    "ts": 1795999763694
   }
 ]
