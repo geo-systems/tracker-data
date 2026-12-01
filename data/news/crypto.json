@@ -1,56 +1,47 @@
 [
   {
-    "bullOrbearForCryptoInvestor": "bearish",
-    "details": "Bitcoin closed November under $60,000, marking its most significant monthly decline since June 2022, down approximately 23% from its opening price. The cryptocurrency also recorded its eighth consecutive weekly loss. Ethereum, XRP, and Solana similarly experienced substantial price reductions, contributing to a generally bearish market sentiment.",
-    "sourceName": "Morningstar",
-    "sourceUrl": "https://www.morningstar.com/news/dow-jones/2026-11-30-bitcoin-below-60000-as-gains-subside-update",
-    "title": "Bitcoin Ends November as Worst Month Since 2022, Below $60K",
-    "id": "12face14-ed2e-42aa-859c-ba6bac69617c",
-    "ts": 1796083003675
+    "bullOrbearForCryptoInvestor": "neutral",
+    "details": "Bitcoin has rebounded above $61,000, recovering some ground after its worst monthly performance since June 2022, having fallen approximately 23% in November. This rebound occurs despite U.S. spot Bitcoin ETFs recording a significant $6.2 billion in net outflows in November, marking their largest monthly outflows to date. Some analysts attribute the price recovery to shifts in derivatives positioning and a \"risk-on spillover\" from traditional equity markets.",
+    "sourceName": "Cointelegraph",
+    "sourceUrl": "https://cointelegraph.com/news/bitcoin-price-rebounds-to-61k-after-worst-monthly-loss-since-june-2022",
+    "title": "Bitcoin Rebounds to $61K Amid ETF Outflows",
+    "id": "c997eaaa-04b9-4d47-8af1-53554aaf646c",
+    "ts": 1796127798172
   },
   {
     "bullOrbearForCryptoInvestor": "neutral",
-    "details": "Ethereum developers are advancing plans to integrate post-quantum cryptography, introducing new consensus rules and economic incentives to bolster network security against potential future threats from artificial intelligence and quantum computing. This strategic move highlights a shift in development priorities towards long-term network resilience.",
-    "sourceName": "Forbes",
-    "sourceUrl": "https://www.forbes.com/sites/anastasiachernikova/2026/11/30/ai-is-forcing-ethereum-to-rethink-its-security-roadmap/",
-    "title": "Ethereum Accelerates Post-Quantum Security Upgrade Plans",
-    "id": "c60d1a46-d909-4ab5-adfc-e1afa69fb942",
-    "ts": 1796083003675
-  },
-  {
-    "bullOrbearForCryptoInvestor": "bullish",
-    "details": "Despite facing billions in unrealized paper losses from their existing digital asset holdings, Bitmine Immersion Technologies and Michael Saylor's Strategy have continued to acquire more Ether and Bitcoin, respectively. Bitmine's Ether reserves are nearing 5% of the total circulating supply, while Strategy added 1,195 BTC for $71.5 million.",
-    "sourceName": "The Block",
-    "sourceUrl": "https://www.theblockcrypto.com/post/279878/michael-saylors-strategy-adds-another-71-5-million-worth-of-bitcoin-as-paper-losses-remain-in-the-billions",
-    "title": "Major Firms Bitmine, Strategy Buy More Crypto Despite Billions in Paper Losses",
-    "id": "61e0a172-02dd-41d6-b319-f6dcd86dc7cb",
-    "ts": 1796083003675
-  },
-  {
-    "bullOrbearForCryptoInvestor": "bullish",
-    "details": "Binance, the world's largest cryptocurrency exchange, announced plans to enable trading in over 1,000 Hong Kong-listed equities and exchange-traded funds (ETFs), allowing users to purchase them directly using the USDC stablecoin. This initiative marks a significant expansion into traditional finance, aiming to evolve into a comprehensive \"all finance\" platform.",
-    "sourceName": "Moneyweb",
-    "sourceUrl": "https://www.moneyweb.co.za/moneyweb-crypto/binance-widens-stock-trading-in-push-into-traditional-finance/",
-    "title": "Binance to Offer Hong Kong Stock & ETF Trading, Expanding to TradFi",
-    "id": "50a448b5-794b-4f4b-bff5-3470bd45b734",
-    "ts": 1796083003675
+    "details": "AI company Anthropic released research on quantum algorithms that could theoretically attack certain lattice-based encryption standards (ML-KEM and ML-DSA). However, experts and Anthropic itself have clarified that these findings currently pose no practical threat to the security of existing cryptocurrencies like Bitcoin or Ethereum, as the algorithms require a quantum computer that does not yet exist.",
+    "sourceName": "Altcoin Buzz",
+    "sourceUrl": "https://altcoinbuzz.io/crypto-news/bitcoin-news/bitcoin-rebounds-toward-60000-as-anthropic-attack-stays-theoretical/",
+    "title": "Anthropic AI Research Poses No Immediate Threat to Crypto Security",
+    "id": "11dd3e9a-7a26-47cb-8175-eed98024ef18",
+    "ts": 1796127798172
   },
   {
     "bullOrbearForCryptoInvestor": "bearish",
-    "details": "Changpeng Zhao, founder of Binance, warned that the cryptocurrency industry should brace for continued hacks at the current pace for another six to twelve months. He estimated that $8.8 billion has been stolen in 2026, and urged crypto firms to heavily invest in security measures and collaborate on an industry-wide alliance to counter evolving threats, particularly those driven by AI.",
-    "sourceName": "TradingView",
-    "sourceUrl": "https://www.tradingview.com/news/coindesk:ef571d798031d:0-binance-founder-warns-of-daily-crypto-hacks-as-ai-threats-grow/",
-    "title": "CZ Predicts Crypto Hacks Will Persist for 6-12 More Months",
-    "id": "f065e0fb-ea90-48f0-b301-07588bf189ae",
-    "ts": 1796083003675
+    "details": "The Cosmos Hub blockchain temporarily halted block production on Monday to implement a software patch for an identified, but unexploited, security vulnerability. User funds are reported to be safe, and the network aims to resume block production once a supermajority of validators have applied the fix. Gemini temporarily suspended ATOM deposits and withdrawals during the outage.",
+    "sourceName": "BigGo Finance",
+    "sourceUrl": "https://biggo.finance/news/cosmos-hub-freezes-atom-chain-to-deploy-fix-for-unexploited-flaw-gemini-halts-transfers",
+    "title": "Cosmos Hub Halts Blockchain for Unexploited Security Vulnerability Fix",
+    "id": "8f468678-fc0b-441f-bfa0-34ddbc6b439e",
+    "ts": 1796127798172
   },
   {
     "bullOrbearForCryptoInvestor": "bearish",
-    "details": "The World Liberty Financial (WLFI) token, associated with Donald Trump's sons, experienced a dramatic overnight price crash of over 50%, with its value falling more than 90% since its launch in September 2025. The venture cited reducing leverage and selling some treasury crypto to address debt after Binance reportedly closed perpetual futures positions for WLFI.",
-    "sourceName": "Investing.com",
-    "sourceUrl": "https://www.investing.com/news/cryptocurrency-news/price-falls-below-59000-more-than-9-off-mondays-peak--bitcoin-btc-3701618",
-    "title": "Trump-Backed WLFI Crypto Token Suffers Over 50% Price Drop",
-    "id": "564755cc-468a-4915-8ae1-21e1d6036844",
-    "ts": 1796083003675
+    "details": "The World Liberty Financial (WLFI) token, backed by the Trump family, experienced a dramatic decline, losing over 50% of its value in a single day and more than 90% since its launch. This collapse comes amidst heightened scrutiny of politically linked crypto assets and accusations of insider circular lending within the project. Trump Media separately announced it cleared $883.5 million in debt using a Bitcoin-backed loan and may sell more BTC in the future.",
+    "sourceName": "The Guardian",
+    "sourceUrl": "https://www.theguardian.com/us-news/2026/nov/30/trump-family-crypto-venture-pressure-token-loses-half-value",
+    "title": "Trump-Backed Crypto Token WLFI Collapses Amid Scrutiny",
+    "id": "05d20446-7f59-41f1-99fa-64643630964d",
+    "ts": 1796127798172
+  },
+  {
+    "bullOrbearForCryptoInvestor": "bearish",
+    "details": "Strategy (formerly MicroStrategy) acquired an additional 1,195 Bitcoin for $71.5 million. Simultaneously, MSCI, a global index provider, removed Strategy's shares from its USA, World, and ACWI indexes, effective November 30. This removal could trigger significant selling of Strategy stock by passive funds, potentially creating indirect downward pressure on Bitcoin's price.",
+    "sourceName": "Blockworks Intel",
+    "sourceUrl": "https://www.blockworksintel.com/news",
+    "title": "MicroStrategy Buys More Bitcoin as MSCI Removes it from Indexes",
+    "id": "f9860299-4f8d-4fb8-bbf3-e0edc6f91da1",
+    "ts": 1796127798172
   }
 ]
