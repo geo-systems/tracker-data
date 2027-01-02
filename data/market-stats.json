@@ -1,24 +1,24 @@
 {
-  "ts": 1798853906509,
+  "ts": 1798878085791,
   "totalCryptoMarketCap": {
-    "price_usd": 1766917799552.3118,
+    "price_usd": 1723341722402.819,
     "change_percentage": {
-      "1d": -5.698146776415896,
-      "7d": -6.796080334156393,
-      "30d": -16.73572629851592,
-      "1y": -43.449329004379
+      "1d": -8.095287892961124,
+      "7d": -7.393921428036565,
+      "30d": -16.241074507858222,
+      "1y": -44.711895594081035
     }
   },
   "global": {
-    "total_24h_volume_usd": 46523723676.41684,
+    "total_24h_volume_usd": 50507949429.38413,
     "asset_dominance": {
       "btc": {
-        "market_dominance_percent": 53.712167583034145,
+        "market_dominance_percent": 54.78908810928973,
         "market_dominance_percent_delta": {
-          "1d": 0.5843241642005665,
-          "7d": 0.42653351032507203,
-          "30d": -2.5115751421197245,
-          "1y": -3.8438662932510397
+          "1d": 1.6671446515603492,
+          "7d": 1.7371101009268273,
+          "30d": -1.0546072617610136,
+          "1y": -2.7322051682514257
         },
         "id": "bitcoin",
         "symbol": "btc",
@@ -26,23 +26,23 @@
         "image_large_url": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png",
         "image_small_url": "https://coin-images.coingecko.com/coins/images/1/small/bitcoin.png",
         "market_cap_rank": 1,
-        "market_cap": 948067104744,
-        "fully_diluted_valuation": 948067104744,
-        "price_usd": 47110,
+        "market_cap": 942934280315,
+        "fully_diluted_valuation": 942934280315,
+        "price_usd": 46855,
         "change_percentage": {
-          "1d": -4.1664,
-          "7d": -6.1473,
-          "30d": -20.5376,
-          "1y": -47.2807
+          "1d": -5.11812,
+          "7d": -4.4902,
+          "30d": -17.9333,
+          "1y": -47.4088
         }
       },
       "eth": {
-        "market_dominance_percent": 10.718692421849301,
+        "market_dominance_percent": 10.820156898188255,
         "market_dominance_percent_delta": {
-          "1d": 0.275536918783688,
-          "7d": 0.38401827639145836,
-          "30d": 1.151743652628511,
-          "1y": -1.1432650502439134
+          "1d": 0.3458218080769875,
+          "7d": 0.581638823588138,
+          "30d": 1.3444499387017608,
+          "1y": -1.051312114892454
         },
         "id": "ethereum",
         "symbol": "eth",
@@ -50,23 +50,23 @@
         "image_large_url": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png",
         "image_small_url": "https://coin-images.coingecko.com/coins/images/279/small/ethereum.png",
         "market_cap_rank": 2,
-        "market_cap": 189259388180,
-        "fully_diluted_valuation": 189259388180,
-        "price_usd": 1546.8,
+        "market_cap": 185976843767,
+        "fully_diluted_valuation": 185976843767,
+        "price_usd": 1519.93,
         "change_percentage": {
-          "1d": -2.67451,
-          "7d": -3.3997,
-          "30d": -6.7763,
-          "1y": -48.9351
+          "1d": -5.09082,
+          "7d": -2.391,
+          "30d": -4.6091,
+          "1y": -49.7409
         }
       },
       "usdt": {
-        "market_dominance_percent": 9.587979106061288,
+        "market_dominance_percent": 9.802725040049848,
         "market_dominance_percent_delta": {
-          "1d": 0.5071979107541811,
-          "7d": 0.6641110065154052,
-          "30d": 1.6190413251681024,
-          "1y": 4.176487781930014
+          "1d": 0.7642697873297468,
+          "7d": 0.7139463859401811,
+          "30d": 1.5886781104529106,
+          "1y": 4.378497151383908
         },
         "id": "tether",
         "symbol": "usdt",
@@ -74,23 +74,23 @@
         "image_large_url": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png",
         "image_small_url": "https://coin-images.coingecko.com/coins/images/325/small/Tether.png",
         "market_cap_rank": 3,
-        "market_cap": 169106143896,
-        "fully_diluted_valuation": 174568323168,
-        "price_usd": 0.999127,
+        "market_cap": 169121314987,
+        "fully_diluted_valuation": 174583984290,
+        "price_usd": 0.999217,
         "change_percentage": {
-          "1d": 0.00854,
-          "7d": -0.0405,
-          "30d": 0.0003,
-          "1y": 0.0147
+          "1d": 0.01841,
+          "7d": -0.009,
+          "30d": 0.0693,
+          "1y": 0.0278
         }
       },
       "usdc": {
-        "market_dominance_percent": 3.898214164127136,
+        "market_dominance_percent": 3.983356789691992,
         "market_dominance_percent_delta": {
-          "1d": 0.20544057954771322,
-          "7d": 0.27056460784999503,
-          "30d": 0.6585077207369667,
-          "1y": 1.6973607243330897
+          "1d": 0.31019143530615123,
+          "7d": 0.2908748062584223,
+          "30d": 0.6453963156947622,
+          "1y": 1.7792223815266723
         },
         "id": "usd-coin",
         "symbol": "usdc",
@@ -98,23 +98,23 @@
         "image_large_url": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png",
         "image_small_url": "https://coin-images.coingecko.com/coins/images/6319/small/USDC.png",
         "market_cap_rank": 4,
-        "market_cap": 68759031248,
-        "fully_diluted_valuation": 68759031248,
-        "price_usd": 0.999667,
+        "market_cap": 68719198756,
+        "fully_diluted_valuation": 68727327850,
+        "price_usd": 0.999716,
         "change_percentage": {
-          "1d": -0.00507,
-          "7d": -0.0179,
-          "30d": 0.0153,
-          "1y": -0.0092
+          "1d": 0.00309,
+          "7d": 0.0064,
+          "30d": 0.0591,
+          "1y": 0.0231
         }
       },
       "bnb": {
-        "market_dominance_percent": 3.333253419048807,
+        "market_dominance_percent": 3.405346543822386,
         "market_dominance_percent_delta": {
-          "1d": 0.06897202601939556,
-          "7d": 0.07078989182479845,
-          "30d": -0.14902925877720907,
-          "1y": -0.32214752010893255
+          "1d": 0.1523215453034945,
+          "7d": 0.1363878231499509,
+          "30d": -0.06655097445573865,
+          "1y": -0.24707820198866415
         },
         "id": "binancecoin",
         "symbol": "bnb",
@@ -122,23 +122,23 @@
         "image_large_url": "https://coin-images.coingecko.com/coins/images/825/large/bnb-icon2_2x.png",
         "image_small_url": "https://coin-images.coingecko.com/coins/images/825/small/bnb-icon2_2x.png",
         "market_cap_rank": 5,
-        "market_cap": 58849470584,
-        "fully_diluted_valuation": 58849470584,
-        "price_usd": 447.5,
+        "market_cap": 58578752832,
+        "fully_diluted_valuation": 58578752832,
+        "price_usd": 445.44,
         "change_percentage": {
-          "1d": -3.18205,
-          "7d": -4.8487,
-          "30d": -20.3619,
-          "1y": -48.4737
+          "1d": -3.74384,
+          "7d": -3.7061,
+          "30d": -17.9964,
+          "1y": -48.546
         }
       },
       "xrp": {
-        "market_dominance_percent": 2.601259027594594,
+        "market_dominance_percent": 2.64845210963896,
         "market_dominance_percent_delta": {
-          "1d": 0.07355521604388837,
-          "7d": -0.162010316223534,
-          "30d": -0.19185747146358878,
-          "1y": -1.2500365825909308
+          "1d": 0.11580454276152663,
+          "7d": -0.09736168284683044,
+          "30d": -0.1419475567865498,
+          "1y": -1.1920967857680398
         },
         "id": "ripple",
         "symbol": "xrp",
@@ -146,23 +146,23 @@
         "image_large_url": "https://coin-images.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png",
         "image_small_url": "https://coin-images.coingecko.com/coins/images/44/small/xrp-symbol-white-128.png",
         "market_cap_rank": 6,
-        "market_cap": 45942370470,
-        "fully_diluted_valuation": 72059863219,
-        "price_usd": 0.720703,
+        "market_cap": 45553515894,
+        "fully_diluted_valuation": 71449951122,
+        "price_usd": 0.714603,
         "change_percentage": {
-          "1d": -2.39139,
-          "7d": -12.2983,
-          "30d": -22.4884,
-          "1y": -61.8207
+          "1d": -3.85583,
+          "7d": -10.8505,
+          "30d": -20.6558,
+          "1y": -61.947
         }
       },
       "sol": {
-        "market_dominance_percent": 1.9626960915435465,
+        "market_dominance_percent": 1.9889894196127185,
         "market_dominance_percent_delta": {
-          "1d": 0.05236084848248157,
-          "7d": 0.010839781323112474,
-          "30d": -0.040088240723370694,
-          "1y": -0.48832130040711674
+          "1d": 0.0706363710672373,
+          "7d": 0.06755743613090037,
+          "30d": 0.02235400991063763,
+          "1y": -0.45174791348221666
         },
         "id": "solana",
         "symbol": "sol",
@@ -170,47 +170,23 @@
         "image_large_url": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png",
         "image_small_url": "https://coin-images.coingecko.com/coins/images/4128/small/solana.png",
         "market_cap_rank": 7,
-        "market_cap": 34662636685,
-        "fully_diluted_valuation": 37175417297,
-        "price_usd": 58.06,
+        "market_cap": 34206321067,
+        "fully_diluted_valuation": 36686022101,
+        "price_usd": 57.3,
         "change_percentage": {
-          "1d": -2.55649,
-          "7d": -6.3233,
-          "30d": -18.4414,
-          "1y": -54.7377
-        }
-      },
-      "figr_heloc": {
-        "market_dominance_percent": 1.7497849784962594,
-        "market_dominance_percent_delta": {
-          "1d": 0.13227516795459926,
-          "7d": 0.12556488544642086,
-          "30d": 0.3102212485699072,
-          "1y": 0.8002208250260902
-        },
-        "id": "figure-heloc",
-        "symbol": "figr_heloc",
-        "name": "Figure Heloc",
-        "image_large_url": "https://coin-images.coingecko.com/coins/images/68480/large/figure.png",
-        "image_small_url": "https://coin-images.coingecko.com/coins/images/68480/small/figure.png",
-        "market_cap_rank": 8,
-        "market_cap": 30946664835,
-        "fully_diluted_valuation": 30946664835,
-        "price_usd": 1.068,
-        "change_percentage": {
-          "1d": 2.74669,
-          "7d": 0.5048,
-          "30d": 1.3037,
-          "1y": 4.3064
+          "1d": -4.68667,
+          "7d": -4.3358,
+          "30d": -15.4639,
+          "1y": -55.038
         }
       },
       "trx": {
-        "market_dominance_percent": 1.534725364340429,
+        "market_dominance_percent": 1.5590897104951593,
         "market_dominance_percent_delta": {
-          "1d": 0.07448468994807533,
-          "7d": 0.10017813822808774,
-          "30d": 0.23057761103486518,
-          "1y": 0.6616080065310058
+          "1d": 0.10521232697809113,
+          "7d": 0.09576224711591275,
+          "30d": 0.2210145762641591,
+          "1y": 0.6875635095983559
         },
         "id": "tron",
         "symbol": "trx",
@@ -218,47 +194,71 @@
         "image_large_url": "https://coin-images.coingecko.com/coins/images/1094/large/photo_2026-04-13_09-59-16.png",
         "image_small_url": "https://coin-images.coingecko.com/coins/images/1094/small/photo_2026-04-13_09-59-16.png",
         "market_cap_rank": 9,
-        "market_cap": 27062077071,
-        "fully_diluted_valuation": 27062077394,
-        "price_usd": 0.284533,
+        "market_cap": 26859143024,
+        "fully_diluted_valuation": 26859159923,
+        "price_usd": 0.2824,
         "change_percentage": {
-          "1d": -0.47376,
-          "7d": -0.4906,
-          "30d": -2.214,
-          "1y": -0.8004
+          "1d": -1.2493,
+          "7d": -1.3678,
+          "30d": -2.4401,
+          "1y": -1.1283
+        }
+      },
+      "hype": {
+        "market_dominance_percent": 0.9210841081896836,
+        "market_dominance_percent_delta": {
+          "1d": 0.04031564925870912,
+          "7d": 0.05431942779234,
+          "30d": 0.21661323710122493,
+          "1y": 0.7370831912179729
+        },
+        "id": "hyperliquid",
+        "symbol": "hype",
+        "name": "Hyperliquid",
+        "image_large_url": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg",
+        "image_small_url": "https://coin-images.coingecko.com/coins/images/50882/small/hyperliquid.jpg",
+        "market_cap_rank": 10,
+        "market_cap": 15806386591,
+        "fully_diluted_valuation": 63855440615,
+        "price_usd": 67.39,
+        "change_percentage": {
+          "1d": -4.07172,
+          "7d": -2.006,
+          "30d": 9.0509,
+          "1y": 175.596
         }
       },
       "zec": {
-        "market_dominance_percent": 0.9535362282977298,
+        "market_dominance_percent": 0.8827525259365835,
         "market_dominance_percent_delta": {
-          "1d": 0.04457180803565608,
-          "7d": 0.22539359263281178,
-          "30d": 0.3352009209409623,
-          "1y": 0.6671516165070013
+          "1d": -0.05364139172719984,
+          "7d": 0.14646290021051833,
+          "30d": 0.2765586236046581,
+          "1y": 0.5935741616606863
         },
         "id": "zcash",
         "symbol": "zec",
         "name": "Zcash",
         "image_large_url": "https://coin-images.coingecko.com/coins/images/486/large/Brandmark-Yellow_%281%29.png",
         "image_small_url": "https://coin-images.coingecko.com/coins/images/486/small/Brandmark-Yellow_%281%29.png",
-        "market_cap_rank": 10,
-        "market_cap": 16773865941,
-        "fully_diluted_valuation": 16801083193,
-        "price_usd": 980.89,
+        "market_cap_rank": 11,
+        "market_cap": 15160802679,
+        "fully_diluted_valuation": 15185879769,
+        "price_usd": 886.56,
         "change_percentage": {
-          "1d": -0.89691,
-          "7d": 21.5163,
-          "30d": 27.8355,
-          "1y": 87.4584
+          "1d": -13.45551,
+          "7d": 10.6475,
+          "30d": 21.5543,
+          "1y": 68.1964
         }
       }
     },
-    "btc_gold_ratio": 13.11959917684417,
+    "btc_gold_ratio": 13.019621461540774,
     "btc_gold_ratio_change_percentage": {
-      "1d": 0,
-      "7d": -2.9502481659865922,
-      "30d": -6.232259029932129,
-      "1y": -36.847172943415075
+      "1d": -1.0944482080290736,
+      "7d": -3.689814392693541,
+      "30d": -6.946814740436926,
+      "1y": -37.32842814633406
     }
   },
   "gold": {
@@ -302,7 +302,7 @@
     "change_percentage": {
       "1d": 0,
       "7d": -2.2247593314603993,
-      "30d": -1.832794776016013,
+      "30d": -1.8953618232521268,
       "1y": 5.936304098198602
     }
   },
@@ -311,7 +311,7 @@
     "change_percentage": {
       "1d": 0,
       "7d": -2.639491966583151,
-      "30d": -0.37709306132067427,
+      "30d": -1.255409010805607,
       "1y": 8.165419258476133
     }
   },
@@ -320,7 +320,7 @@
     "change_percentage": {
       "1d": 0,
       "7d": -2.015006621568583,
-      "30d": -3.3878849926466295,
+      "30d": -3.1981820013028246,
       "1y": 2.352902802640294
     }
   },
@@ -329,7 +329,7 @@
     "classification": "normal",
     "change_percentage": {
       "1d": 0,
-      "7d": 19.36572805892652,
+      "7d": 14.646793157377644,
       "30d": -4.171173286041555,
       "1y": 21.915921812641052
     }
@@ -346,87 +346,87 @@
   "btcAth": {
     "ath_usd": 126080,
     "ath_date_iso": "2025-10-06T10:57:42.000Z",
-    "ath_change_percentage": -62.63452,
-    "current_price_usd": 47110
+    "ath_change_percentage": -62.84453,
+    "current_price_usd": 46846
   },
   "topExchanges": [
     {
       "id": "gdax",
       "name": "Coinbase Exchange",
-      "trade_volume_24h_btc": 21823.75066994598,
-      "volume_dominance_percentage": 9.51512428870344,
+      "trade_volume_24h_btc": 22328.716599778705,
+      "volume_dominance_percentage": 9.049489385986098,
       "trust_score": 10,
       "image_url": "https://coin-images.coingecko.com/markets/images/23/small/Coinbase_Coin_Primary.png?1706864258"
     },
     {
       "id": "okex",
       "name": "OKX",
-      "trade_volume_24h_btc": 21206.19079277417,
-      "volume_dominance_percentage": 9.2458690595783,
+      "trade_volume_24h_btc": 23571.432899816864,
+      "volume_dominance_percentage": 9.553143410019825,
       "trust_score": 10,
       "image_url": "https://coin-images.coingecko.com/markets/images/96/small/WeChat_Image_20220117220452.png?1706864283"
     },
     {
       "id": "kraken",
       "name": "Kraken",
-      "trade_volume_24h_btc": 16780.898682544223,
-      "volume_dominance_percentage": 7.316447986204165,
+      "trade_volume_24h_btc": 17270.95880298369,
+      "volume_dominance_percentage": 6.999657041415136,
       "trust_score": 10,
       "image_url": "https://coin-images.coingecko.com/markets/images/29/small/kraken.jpg?1706864265"
     },
     {
       "id": "binance",
       "name": "Binance",
-      "trade_volume_24h_btc": 91822.71305903212,
-      "volume_dominance_percentage": 40.03457244798177,
+      "trade_volume_24h_btc": 101399.48083608082,
+      "volume_dominance_percentage": 41.09566805911757,
       "trust_score": 10,
       "image_url": "https://coin-images.coingecko.com/markets/images/52/small/binance.jpg?1706864274"
     },
     {
       "id": "gate",
       "name": "Gate",
-      "trade_volume_24h_btc": 22110.369175763524,
-      "volume_dominance_percentage": 9.640089550062116,
+      "trade_volume_24h_btc": 24338.885350356206,
+      "volume_dominance_percentage": 9.864180221041629,
       "trust_score": 10,
       "image_url": "https://coin-images.coingecko.com/markets/images/60/small/Frame_1.png?1747795534"
     },
     {
       "id": "bitget",
       "name": "Bitget",
-      "trade_volume_24h_btc": 13672.86943770445,
-      "volume_dominance_percentage": 5.961351650801946,
+      "trade_volume_24h_btc": 14463.871565061847,
+      "volume_dominance_percentage": 5.861987258577617,
       "trust_score": 10,
       "image_url": "https://coin-images.coingecko.com/markets/images/540/small/2023-07-25_21.47.43.jpg?1706864507"
     },
     {
       "id": "bitstamp",
       "name": "Bitstamp by Robinhood",
-      "trade_volume_24h_btc": 3662.3987974194597,
-      "volume_dominance_percentage": 1.5968006727750264,
+      "trade_volume_24h_btc": 3585.1192324119024,
+      "volume_dominance_percentage": 1.4529943221872268,
       "trust_score": 9,
       "image_url": "https://coin-images.coingecko.com/markets/images/9/small/bitstamp.jpg?1706864251"
     },
     {
       "id": "bybit_spot",
       "name": "Bybit",
-      "trade_volume_24h_btc": 27840.823240231166,
-      "volume_dominance_percentage": 12.138559381336558,
+      "trade_volume_24h_btc": 28031.550944122653,
+      "volume_dominance_percentage": 11.36076144851427,
       "trust_score": 9,
       "image_url": "https://coin-images.coingecko.com/markets/images/698/small/bybit_spot.png?1706864649"
     },
     {
       "id": "bitvavo",
       "name": "Bitvavo",
-      "trade_volume_24h_btc": 3640.6445207793786,
-      "volume_dominance_percentage": 1.5873158390646471,
+      "trade_volume_24h_btc": 3997.9870452289106,
+      "volume_dominance_percentage": 1.620323370106615,
       "trust_score": 9,
       "image_url": "https://coin-images.coingecko.com/markets/images/714/small/bitvavo-mark-square-black.png?1706864670"
     },
     {
       "id": "crypto_com",
       "name": "Crypto.com Exchange",
-      "trade_volume_24h_btc": 6797.8871118093875,
-      "volume_dominance_percentage": 2.9638691234920382,
+      "trade_volume_24h_btc": 7752.068427614015,
+      "volume_dominance_percentage": 3.141795483033997,
       "trust_score": 9,
       "image_url": "https://coin-images.coingecko.com/markets/images/589/small/h2oMjPp6_400x400.jpg?1706864542"
     }
@@ -437,9 +437,15 @@
     "estimated_halving_cycle_percentage": 68
   },
   "fearAndGreed": {
-    "index": 19,
+    "index": 12,
     "classification": "Extreme Fear",
     "history": [
+      [
+        1799452800000,
+        12,
+        "Extreme Fear",
+        "2027-01-09T00:00:00.000Z"
+      ],
       [
         1799366400000,
         19,
@@ -1023,12 +1029,6 @@
         "2026-10-04T00:00:00.000Z"
       ],
       [
-        1790985600000,
-        74,
-        "Greed",
-        "2026-10-03T00:00:00.000Z"
-      ],
-      [
         1790726400000,
         71,
         "Greed",
@@ -1263,10 +1263,10 @@
         "2026-01-07T00:00:00.000Z"
       ],
       [
-        1767225600000,
-        20,
-        "Extreme Fear",
-        "2026-01-01T00:00:00.000Z"
+        1767312000000,
+        28,
+        "Fear",
+        "2026-01-02T00:00:00.000Z"
       ],
       [
         1766793600000,
@@ -2581,7 +2581,7 @@
         "classification": "Extreme Fear"
       },
       "30d": {
-        "index": 12,
+        "index": 13,
         "classification": "Extreme Fear"
       },
       "1y": {
@@ -2591,12 +2591,12 @@
     }
   },
   "fangPlus": {
-    "price_usd": 17345.779296875,
+    "price_usd": 17345.80078125,
     "change_percentage": {
       "1d": 0,
-      "7d": -3.564000874337637,
-      "30d": 1.9146349048460478,
-      "1y": 11.352927107786238
+      "7d": -3.563881429305318,
+      "30d": 2.370861688995592,
+      "1y": 11.353065028833335
     }
   },
   "botz": {
@@ -2604,7 +2604,7 @@
     "change_percentage": {
       "1d": 0,
       "7d": -3.2298488523371214,
-      "30d": -0.9945443220519913,
+      "30d": -1.8447834410109676,
       "1y": -15.93570858081412
     }
   },
